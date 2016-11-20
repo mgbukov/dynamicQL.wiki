@@ -1,4 +1,5 @@
 ## potential problems
 
 1. RL state does not know about physical state: trajectory loops potentially dangerous for convergence
-2. Replays/Forced Learning induce overfitting: non-best (s,a) pairs also updated thru the tilings 
+2. Replays/Forced Learning induce overfitting: non-best (s,a) pairs also updated thru the tilings. This would not occur
+in a tabular algorithm but this is also the main reason why tabular methods learn slower. 
