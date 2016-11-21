@@ -1,7 +1,7 @@
 # Nov 2016
 
 <details><summary>20 Nov 2016: updated learning algorithm in branch RL_2LS </summary><p>
-1. improved GS in h, and traces update <br />
+1. improved GD in h, and traces update <br />
 2. introduced search_sorted in function find_tile to improve speed [binary search ~log(N), argmin -- ~N].
 </p></details>
 
