@@ -1,3 +1,6 @@
-1. replace eps greedy with Boltzmann
-2. wandering off the grid --> restrict actions
+1. soft-max beta increased linearly
+2. use np.arrays instead of lists; remove RL functions
+3. run jobs on scc
+4. write analysis code and movie on Bloch sphere
+5. optimise sent and energy 
 
