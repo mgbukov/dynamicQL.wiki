@@ -1,5 +1,10 @@
 # Nov 2016
 
+<details><summary>20 Nov 2016: updated learning algorithm in branch RL_2LS </summary><p>
+1. improved GS in h, and traces update <br />
+2. introduced search_sorted in function find_tile to improve speed [binary search ~log(N), argmin -- ~N].
+</p></details>
+
 <details><summary>19 Nov 2016: discussed code optimisation with Phil </summary><p>
 1. cleared up the code in RL_2LS from junk <br />
 2. introduced softmax exploration
