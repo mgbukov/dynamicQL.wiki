@@ -2,6 +2,7 @@
 <details><summary>21 Nov 2016: Simulated annealing results for multiple set of parameters in annealing_2LS </summary><p>
 1. It appears the 2LS problem might just be convex (just do stochastic gradient descent, no need for annealing) <br />
 2. New optional parameter: Number of times the fidelity is evaluated. This fixes the computational complexity so one can compare different methods.
+3. prepared RL code for cythonisation. 
 </p></details>
 
 <details><summary>20 Nov 2016: updated learning algorithm in branch RL_2LS </summary><p>
