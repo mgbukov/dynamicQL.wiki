@@ -1,3 +1,3 @@
 3. run jobs on scc
-5. try new reward: sent and energy 
+5. change direction of sweeping
 
