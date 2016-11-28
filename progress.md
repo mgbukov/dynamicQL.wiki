@@ -1,4 +1,14 @@
 # Nov 2016
+
+<details><summary>27 Nov 2016: adding automatic protocol analyser plot_data.py </summary><p>
+1. plots fidelity, energy difference (above inst GS), energy fluctuations (in inst H(t)), entanglement entropy (for L>1), and diagonal entropy in basis of target state <br />
+2. producing simulation for vector on Bloch sphere (requires "sudo port install ffmpeg") <br /> 
+</p></details>
+
+<details><summary>26 Nov 2016: exploring different learning strategies with replays </summary><p>
+1. alternating episodes following the softmax Q and best encountered policies improves policy fast in the beginning but still has problems after replays are turned off
+</p></details>
+
 <details><summary>21 Nov 2016: Simulated annealing results for multiple set of parameters in annealing_2LS </summary><p>
 1. It appears the 2LS problem might just be convex (just do stochastic gradient descent, no need for annealing) <br />
 2. New optional parameter: Number of times the fidelity is evaluated. This fixes the computational complexity so one can compare different methods.<br />
