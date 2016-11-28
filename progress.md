@@ -1,5 +1,11 @@
 # Nov 2016
 
+<details><summary>28 Nov 2016: optimising exploration </summary><p>
+1. tried out different exploration-exploitation schemes <br />
+2. reducing Sent and Energy doesn't work (used only 20 t-steps for L=4 with symmetries) <br /> 
+3. wrote a data evaluation code to read in the data files and updated existing code
+</p></details>
+
 <details><summary>27 Nov 2016: adding automatic protocol analyser plot_data.py </summary><p>
 1. plots fidelity, energy difference (above inst GS), energy fluctuations (in inst H(t)), entanglement entropy (for L>1), and diagonal entropy in basis of target state <br />
 2. producing simulation for vector on Bloch sphere (requires "sudo port install ffmpeg") <br /> 
