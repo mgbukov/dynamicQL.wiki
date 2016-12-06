@@ -1,6 +1,6 @@
 # Dec 2016
 
-<details><summary>2 Dec 2016: Introduced a new simulated annealed options </summary><p>
+<details><summary>2 Dec 2016: Introduced a new simulated annealed option </summary><p>
 1. Simulated annealing can now be constrained to follow the same set of actions as the reinforcement learning method <br />
 2. This is an option that can be changed, so SA also is unconstrained.
 3. Added a note on simulated annealing on the dropbox <br />  
