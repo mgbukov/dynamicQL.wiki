@@ -1,7 +1,9 @@
 # Dec 2016
 
 <details><summary>7 Dec 2016: discussion with Pankaj, Dries and Toli </summary><p>
+
 1. The problem has a phase transition to a glass in time at T': think of protocol as a spin configuration (Ising --> Potts for bang --> cont). Check this using the annealer at zero temperature by mapping out the Edwards-Anderson order parameter. <br />
+
 2. Dries: map out the fidelity DOS, and define a temperature (this is the RL and annealing temp!). This temperature can be negative (deep consequences for the learning problem). <br /> 
 
 3. Toli: keep the norm of the total magnetic field fixed (--> rescale coeff of S^z by \sqrt{1+h^2(t)}). Expecting the continuous protocol to give better fidelities than the bang-bang one. <br />
