@@ -2,14 +2,14 @@
 
 <details><summary>7 Dec 2016: discussion with Pankaj, Dries and Toli </summary><p>
 1. The problem has a phase transition to a glass in time at T': think of protocol as a spin configuration (Ising --> Potts for bang --> cont). Check this using the annealer at zero temperature by mapping out the Edwards-Anderson order parameter. <br />
-2. Dries: map out the fidelity DOS, and define a temperature (this is the RL and annealing temp!). This temperature can be negative (deep consequences for the learning problem).  
-<br /> 
-3. Toli: keep the norm of the total magnetic field fixed (--> rescale coeff of S^z by \sqrt{1+h^2(t)}). Expecting the continuous protocol to give better fidelities than the bang-bang one. 
-<br />
-4. Pankaj: optimisation problem is a glass -- if the reward is given at the end of the protocol, the effective model should be a random-energy model; if rewards are given at each step, the `energies' (i.e. fidelities) are correlated [no random-energy model] but it's still a glass.
-<br /> 
-5. Pankaj: should use the fidelity DOS, an estimate of which is updated online, to choose the annealer/RL agent's exploration temperature.
-<br />
+2. Dries: map out the fidelity DOS, and define a temperature (this is the RL and annealing temp!). This temperature can be negative (deep consequences for the learning problem). <br /> 
+
+3. Toli: keep the norm of the total magnetic field fixed (--> rescale coeff of S^z by \sqrt{1+h^2(t)}). Expecting the continuous protocol to give better fidelities than the bang-bang one. <br />
+
+4. Pankaj: optimisation problem is a glass -- if the reward is given at the end of the protocol, the effective model should be a random-energy model; if rewards are given at each step, the `energies' (i.e. fidelities) are correlated [no random-energy model] but it's still a glass. <br /> 
+
+5. Pankaj: should use the fidelity DOS, an estimate of which is updated online, to choose the annealer/RL agent's exploration temperature. <br />
+
 6. Toli: as a many-body example take the spin model and ramp thru a critical point and without a critical point. Map out best fidelity as a function of L and T. Compare annealer, RL agent and counter-diabatic (?) protocols. 
 </p></details>
 
