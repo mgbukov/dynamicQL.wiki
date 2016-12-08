@@ -15,7 +15,7 @@
 6. Toli: as a many-body example take the spin model and ramp thru a critical point and without a critical point. Map out best fidelity as a function of L and T. Compare annealer, RL agent and counter-diabatic (?) protocols. 
 </p></details>
 
-<details><summary>6 Dec 2016: analised RL data </summary><p>
+<details><summary>6 Dec 2016: analysed RL data </summary><p>
 1. wrote automated plot functions <br />
 2. created plots and Bloch sphere movies for bang-bang and continuous protocols <br /> 
 </p></details>
