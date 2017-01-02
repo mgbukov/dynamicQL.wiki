@@ -12,7 +12,7 @@
 
 <details><summary>9 Dec 2016: discussion with Pankaj, drawing figs for paper to tell the story </summary></p></details>
 
-<details><summary>7 Dec 2016: discussion with Pankaj, Dries and Toli </summary></details>
+<details><summary>7 Dec 2016: discussion with Pankaj, Dries and Toli </summary>
 
 1. The problem has a phase transition to a glass in time at T': think of protocol as a spin configuration (Ising --> Potts for bang --> cont). Check this using the annealer at zero temperature by mapping out the Edwards-Anderson order parameter. <br />
 
