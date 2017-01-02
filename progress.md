@@ -3,9 +3,17 @@
  - First running zero-temperature with various evolution times <br/>
  - Saving protocols and all internal info for later use (computing order parameters and different metrics, etc.) 
  - Quenching from T=0.04 with different number of quenches
+ - Preparing slides
 </p></details>
 
 # Dec 2016
+
+<details><summary>29 Dec 2016: tex-ing paper -- drafting spin glass transition </summary></p></details>
+
+<details><summary>27 Dec 2016: tex-ing paper -- drafting 2LS </summary></p></details>
+
+<details><summary>26 Dec 2016: tex-ing paper -- drafting intro </summary></p></details>
+
 <details><summary>15 Dec 2016: Simulated annealing set-up so it can be compared one to one with reinforcement learning.</summary><p></details>
 
 <details><summary>14 Dec 2016: started drafting paper </summary></p></details>
