@@ -1,4 +1,4 @@
-# Jan 2016
+# Jan 2017
 <details><summary>2 Jan 2017: Running simulated annealing for obtaining bunch or comparisons</summary><p>
  - First running zero-temperature with various evolution times <br/>
  - Saving protocols and all internal info for later use (computing order parameters and different metrics, etc.) 
