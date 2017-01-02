@@ -1,8 +1,8 @@
-* Marin:
+* **Marin**:
  - change direction of sweeping (is it possible?)
  - Check MB protocol for stability
  - idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
-* Alex:
+* **Alex**:
  - Run simulations (SA) : Fidelity vs evolution time. Fidelity vs. computation time.
  - Implement a stochastic gradient descent option (annealing at zero temperature)
  - Run codes for following specifications and compute the following quantities:
