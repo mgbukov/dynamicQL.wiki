@@ -7,6 +7,7 @@
  - Implemented gradient stochastic descent (zero-temperature annealing, stops automatically when local minima is reached)
  - Made the code easy to use from the command line and added multiple utility functions to code
  - (Alex) Reviewing draft
+ - (Alex) Running jobs on local cluster (!)
 </p></details>
 
 # Dec 2016
