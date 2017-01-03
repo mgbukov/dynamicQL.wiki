@@ -4,6 +4,9 @@
  - Saving protocols and all internal info for later use (computing order parameters and different metrics, etc.) 
  - Quenching from T=0.04 with different number of quenches
  - Preparing slides
+ - Implemented gradient stochastic descent (zero-temperature annealing, stops automatically when local minima is reached)
+ - Made the code easy to use from the command line and added multiple utility functions to code
+ - (Alex) Reviewing draft
 </p></details>
 
 # Dec 2016
