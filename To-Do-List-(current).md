@@ -1,9 +1,9 @@
 # Jan 2017
 <details><summary>2 Jan 2017</summary><p>
 * **Marin**:
- - [] change direction of sweeping (is it possible?)
- - [] Check MB protocol for stability
- - [] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
+ - [ ] change direction of sweeping (is it possible?)
+ - [ ] Check MB protocol for stability
+ - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
 * **Alex**:
  - [x] Run simulations (SA) : Fidelity vs evolution time. Fidelity vs. computation time.
  - [x] Do the F vs total time T curve
@@ -14,6 +14,6 @@
   - psi_i=GS(hx=-1), psi_f=GS(hx=+1)
   - hx\in[-4,4] [the initial field is pre-quenched to -4.0]
   - Time slices: np.linspace(0.25,2.5,10). Running 2E4 episodes (Marin)
- - [] Compute EA order parameter 
- - [] Perform t-SNE plots of obtained bang-bang spin configurations (could be Potts spin too) 
+ - [ ] Compute EA order parameter 
+ - [ ] Perform t-SNE plots of obtained bang-bang spin configurations (could be Potts spin too) 
 </p></details>
