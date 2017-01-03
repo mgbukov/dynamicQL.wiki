@@ -1,3 +1,5 @@
+# Jan 2017
+<details><summary>2 Jan 2017</summary><p>
 * **Marin**:
  - change direction of sweeping (is it possible?)
  - Check MB protocol for stability
@@ -14,3 +16,4 @@
  - Time slices: np.linspace(0.25,2.5,10). Running 2E4 episodes (Marin)
  - Compute EA order parameter 
  - Perform t-SNE plots of obtained bang-bang spin configurations (could be Potts spin too) 
+</p></details>
