@@ -4,6 +4,7 @@
  - [ ] Check MB protocol for stability
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
 * **Alex**:
+ - [ ] Implement comments draft
  - [ ] Analysis for simulated annealing
  - [x] Run simulations (SGA) : Fidelity vs evolution time. Fidelity vs. computation time.
  - [x] Do the F vs total time T curve
