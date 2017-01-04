@@ -1,10 +1,11 @@
-<details><summary>** Jan 2017 **</summary><p>
+<details><summary>**Jan 2017**</summary><p>
 * **Marin**:
  - [ ] change direction of sweeping (is it possible?)
  - [ ] Check MB protocol for stability
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
 * **Alex**:
- - [x] Run simulations (SA) : Fidelity vs evolution time. Fidelity vs. computation time.
+ - [ ] Analysis for simulated annealing
+ - [x] Run simulations (SGA) : Fidelity vs evolution time. Fidelity vs. computation time.
  - [x] Do the F vs total time T curve
  - [x] Save the optimal protocols and the inst. fidelity vs iteration number within every run
  - [x] Run codes for following specifications and compute the following quantities:
