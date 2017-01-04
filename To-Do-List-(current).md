@@ -1,4 +1,4 @@
-<details><summary># Jan 2017</summary><p>
+<details><summary>** Jan 2017 **</summary><p>
 * **Marin**:
  - [ ] change direction of sweeping (is it possible?)
  - [ ] Check MB protocol for stability
