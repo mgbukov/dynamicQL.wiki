@@ -5,7 +5,7 @@
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
 * **Alex**:
  - [ ] Check EA OP for continuous protocol
- - [ ] Note on EA order parameter, email Marin, Pankaj
+ - [x] Note on EA order parameter, email Marin, Pankaj
  - [ ] Check what happens when you reduce $dt$. Try $dt=0.01,0.025$.
  - [ ] Implement comments draft
  - [ ] Analysis for simulated annealing
