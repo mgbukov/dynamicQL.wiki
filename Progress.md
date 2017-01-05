@@ -1,5 +1,10 @@
 # Jan 2017
-<details><summary>3 Jan 2017: Stochastic gradient ascent results </summary><p>
+<details><summary>5 Jan 2017: Stochastic gradient descent/continuous protocol </summary><p>
+- Discussion with Marin. 
+- Running continuous protocol and checking vs. bang-bang protocols
+</p></details>
+
+<details><summary>3 Jan 2017: Stochastic gradient descent results </summary><p>
  - Compiled stochastic gradient ascent data
  - Fidelity vs time plots
  - Fluctuations in fidelity
