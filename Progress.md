@@ -1,4 +1,10 @@
 # Jan 2017
+<details><summary>6 Jan 2017: Continuous protocol plots </summary><p>
+- Discussion with Marin.
+- Producing plots/ running jobs on the scc
+</p></details>
+
+
 <details><summary>5 Jan 2017: Stochastic gradient descent/continuous protocol </summary><p>
 - Discussion with Marin. 
 - Running continuous protocol and checking vs. bang-bang protocols
