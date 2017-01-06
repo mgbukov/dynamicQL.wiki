@@ -4,6 +4,7 @@
  - [ ] Check MB protocol for stability
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
 * **Alex**:
+ - [ ] Fix the number of potential bangs by adjust dt
  - [ ] Check PCA plots
  - [ ] Check what happens when you reduce $dt$. Try $dt=0.01,0.025$.
  - [ ] Implement comments draft
