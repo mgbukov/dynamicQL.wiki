@@ -3,13 +3,13 @@
  - [ ] change direction of sweeping (is it possible?)
  - [ ] Check MB protocol for stability
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
+ - [x] Implement Alex comments draft
 * **Alex**:
- - [ ] Fix the number of potential bangs by adjust dt
+ - [ ] Fix the number of potential bangs by adjusting dt. 
  - [ ] Check PCA plots
  - [ ] Check what happens when you reduce $dt$. Try $dt=0.01,0.025$.
- - [ ] Implement comments draft
  - [ ] Analysis for simulated annealing
- - [ ] Check EA OP for continuous protocol
+ - [x] Check EA OP for continuous protocol
  - [x] Note on EA order parameter, email Marin, Pankaj
  - [x] Run simulations (SGA) : Fidelity vs evolution time. Fidelity vs. computation time.
  - [x] Do the F vs total time T curve
