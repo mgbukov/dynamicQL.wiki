@@ -5,7 +5,7 @@
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
  - [x] Implement Alex comments draft
 * **Alex**:
- - [ ] Run jobs on the scc - setup working environments.
+ - [x] Run jobs on the scc - setup working environments.
  - [ ] Fix the number of potential bangs by adjusting dt. 
  - [ ] Check PCA plots
  - [ ] Check what happens when you reduce $dt$. Try $dt=0.01,0.025$.
