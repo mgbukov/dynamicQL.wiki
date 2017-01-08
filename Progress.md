@@ -1,4 +1,12 @@
 # Jan 2017
+<details><summary>8 Jan 2017: Running jobs on the scc of SGD </summary><p>
+- Running jobs for dt=0.01 and 0.005 for bang-bang8 and continuous protocols.
+- Running jobs with fixing number of time steps for varying Tmax.
+</p></details>
+<details><summary>7 Jan 2017: Setting up Quspin on scc </summary><p>
+- Conda install not working, need to clone repo and use python setup.py install.
+</p></details>
+
 <details><summary>6 Jan 2017: Continuous protocol plots </summary><p>
 - Discussion with Marin.
 - Producing plots/ running jobs on the scc
