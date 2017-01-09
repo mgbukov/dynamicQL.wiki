@@ -5,10 +5,11 @@
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
  - [x] Implement Alex comments draft
 * **Alex**:
- - [ ] Fix the number of potential bangs by adjusting dt. 
+ - [ ] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
  - [ ] Check PCA plots
  - [ ] Check what happens when you reduce $dt$. Try $dt=0.01,0.025$.
  - [ ] Analysis for simulated annealing
+ - [x] Fix the number of potential bangs by adjusting dt. 
  - [x] Run jobs on the scc - setup working environments.
  - [x] Check EA OP for continuous protocol
  - [x] Note on EA order parameter, email Marin, Pankaj
