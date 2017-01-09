@@ -6,9 +6,9 @@
  - [x] Implement Alex comments draft
 * **Alex**:
  - [ ] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
- - [ ] Check PCA plots
- - [ ] Check what happens when you reduce $dt$. Try $dt=0.01,0.025$.
- - [ ] Analysis for simulated annealing
+ - [ ] Check PCA plots.
+ - [ ] Analysis for simulated annealing.
+ - [x] Check what happens when you reduce $dt$. Try $dt=0.01,0.025$.
  - [x] Fix the number of potential bangs by adjusting dt. 
  - [x] Run jobs on the scc - setup working environments.
  - [x] Check EA OP for continuous protocol
