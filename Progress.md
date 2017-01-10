@@ -3,10 +3,12 @@
 - Analyzing data for SGD (should have everything we need). Plots on dropbox
 - Running SA jobs. Exploring. Fixing parameters to match data we have for RL.
 </p></details>
+
 <details><summary>8 Jan 2017: Running jobs on the scc of SGD </summary><p>
 - Running jobs for dt=0.01 and 0.005 for bang-bang8 and continuous protocols.
 - Running jobs with fixing number of time steps for varying Tmax.
 </p></details>
+
 <details><summary>7 Jan 2017: Setting up Quspin on scc </summary><p>
 - Conda install not working, need to clone repo and use python setup.py install.
 </p></details>
