@@ -1,7 +1,6 @@
 # Jan 2017
 <details><summary>10 Jan 2017: Running jobs on the scc of SA + data analysis</summary><p>
 - Analyzing data for SGD (should have everything we need). Plots on dropbox
-- Running SA jobs. Exploring. Fixing parameters to match data we have for RL.
 - Recording available data in excel-like sheet on dropbox (using Numbers)
 </p></details>
 
