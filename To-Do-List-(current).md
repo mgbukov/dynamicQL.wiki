@@ -8,8 +8,8 @@
  - [ ] Run scc with dt variable but nstep=$100,150,200$
  - [ ] Look at entropy.
  - [ ] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
- - [ ] Check PCA plots.
- - [ ] Adjust code for SA. Proceed with running jobs on scc and analyze data.
+ - [ ] Adjust code for SA (small fixes). Proceed with running jobs on scc and analyze data.
+ - [x] Check PCA plots.
  - [x] Check what happens when you reduce $dt$. Try $dt=0.01,0.025$.
  - [x] Fix the number of potential bangs by adjusting dt. 
  - [x] Run jobs on the scc - setup working environments.
