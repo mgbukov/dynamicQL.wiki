@@ -1,4 +1,9 @@
 # Jan 2017
+<details><summary>12 Jan 2017: Group discussion</summary><p>
+- What order parameter to compute exactly (fluctuations in h_i^t) 
+- Kink and phase transition
+- Entropy and fidelity histograms would be helpful
+</p></details>
 <details><summary>10 Jan 2017: Running jobs on the scc of SA + data analysis</summary><p>
 - Analyzing data for SGD (should have everything we need). Plots on dropbox
 - Recording available data in excel-like sheet on dropbox (using Numbers)
