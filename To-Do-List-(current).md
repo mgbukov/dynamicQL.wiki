@@ -5,6 +5,8 @@
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
  - [x] Implement Alex comments draft
 * **Alex**:
+ - [ ] Run scc with dt variable but nstep=$100,150,200$
+ - [ ] Look at entropy.
  - [ ] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
  - [ ] Check PCA plots.
  - [ ] Adjust code for SA. Proceed with running jobs on scc and analyze data.
