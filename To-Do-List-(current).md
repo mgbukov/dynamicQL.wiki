@@ -8,6 +8,7 @@
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
  - [ ] change direction of sweeping (is it possible?)
 * **Alex**:
+ - [ ] Check the effect of increasing hmax on the step (kink)
  - [ ] Run SA at finite T for 2LS and get fidelities
  - [ ] Look at entropy
  - [ ] get DOS by random sampling
