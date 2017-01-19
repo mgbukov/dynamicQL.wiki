@@ -2,6 +2,8 @@
 * **Dries**:
  - [ ] calculate constrained CD protocols numerically
 * **Marin**:
+ - [ ] MF spin glass theory: from a paramagnet there's a dynamical transition in time used for GD and a static transition from exponentially many minima to polynomially many. 
+ - [ ] define correlation time (number of consecutive time steps which matter for obtaining unit fidelity) vs T. In MB system this might always be as big as the total ramp time T. 
  - [ ] finish plots for 2LS part of paper
  - [ ] smear out protocols at a fixed $\delta t$ and re-calculate $q_{EA}$
  - [ ] Check MB protocol for stability
