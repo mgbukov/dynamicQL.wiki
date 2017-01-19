@@ -14,9 +14,9 @@
  - [ ] Run SA at finite T for 2LS and get fidelities
  - [ ] Look at entropy
  - [ ] get DOS by random sampling
- - [ ] calculate $q_{EA}$ for dt = 0.005, 0.02, 0.05 and $T \in [0.0, 2.0]$ 
  - [ ] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
- - [ ] Adjust code for SA (small fixes). Proceed with running jobs on scc and analyze data.
+ - [x] Adjust code for SA (small fixes).
+ - [x] calculate $q_{EA}$ for dt = 0.005, 0.02, 0.05 and $T \in [0.0, 3.0]$ 
  - [x] Run scc with dt variable but nstep=$100,150,200$
  - [x] Check PCA plots.
  - [x] Check what happens when you reduce $dt$. Try $dt=0.01,0.025$.
