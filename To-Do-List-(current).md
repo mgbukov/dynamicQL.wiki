@@ -2,7 +2,8 @@
 * **Dries**:
  - [ ] calculate constrained CD protocols numerically
 * **Marin**:
- - [ ] MF spin glass theory: from a paramagnet there's a dynamical transition in time used for GD and a static transition from exponentially many minima to polynomially many (same as checking the entropy, see below). 
+ - [ ] MF spin glass theory: from a paramagnet there's a dynamical transition in time used for GD and a static transition from exponentially many minima to polynomially many (same as checking the entropy, see below).
+ - [ ] Look at entropy 
  - [ ] define correlation time (number of consecutive time steps which matter for obtaining unit fidelity) vs T. In MB system this might always be as big as the total ramp time T. 
  - [ ] finish plots for 2LS part of paper
  - [x] smear out protocols at a fixed $\delta t$ and re-calculate $q_{EA}$
@@ -11,7 +12,6 @@
  - [ ] run $dt=0.01, 0.005$ to get the odd points
  - [ ] get DOS by random sampling
  - [ ] Run SA at finite T for 2LS and get fidelities
- - [ ] Look at entropy
  - [ ] Check the effect of increasing hmax on the $T_{min}$ transition (kink)
  - [x] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
  - [x] Adjust code for SA (small fixes).
@@ -37,6 +37,7 @@
 
 * **MB part**:
  - [ ] Check MB protocol for stability
+
 * **further studies**:
  - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
  - [ ] change direction of sweeping (is it possible?)
