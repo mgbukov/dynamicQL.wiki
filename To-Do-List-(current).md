@@ -14,7 +14,7 @@
  - [ ] Run SA at finite T for 2LS and get fidelities
  - [ ] Look at entropy
  - [ ] get DOS by random sampling
- - [ ] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
+ - [x] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
  - [x] Adjust code for SA (small fixes).
  - [x] calculate $q_{EA}$ for dt = 0.005, 0.02, 0.05 and $T \in [0.0, 3.0]$ 
  - [x] Run scc with dt variable but nstep=$100,150,200$
