@@ -2,18 +2,17 @@
 * **Dries**:
  - [ ] calculate constrained CD protocols numerically
 * **Marin**:
- - [ ] MF spin glass theory: from a paramagnet there's a dynamical transition in time used for GD and a static transition from exponentially many minima to polynomially many. 
+ - [ ] MF spin glass theory: from a paramagnet there's a dynamical transition in time used for GD and a static transition from exponentially many minima to polynomially many (same as checking the entropy, see below). 
  - [ ] define correlation time (number of consecutive time steps which matter for obtaining unit fidelity) vs T. In MB system this might always be as big as the total ramp time T. 
  - [ ] finish plots for 2LS part of paper
- - [ ] smear out protocols at a fixed $\delta t$ and re-calculate $q_{EA}$
- - [ ] Check MB protocol for stability
- - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
- - [ ] change direction of sweeping (is it possible?)
+ - [x] smear out protocols at a fixed $\delta t$ and re-calculate $q_{EA}$
 * **Alex**:
- - [ ] Check the effect of increasing hmax on the step (kink)
+ - [ ] get all 400 realisations for all T and dt (need for entropy)
+ - [ ] run $dt=0.01, 0.005$ to get the odd points
+ - [ ] get DOS by random sampling
  - [ ] Run SA at finite T for 2LS and get fidelities
  - [ ] Look at entropy
- - [ ] get DOS by random sampling
+ - [ ] Check the effect of increasing hmax on the $T_{min}$ transition (kink)
  - [x] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
  - [x] Adjust code for SA (small fixes).
  - [x] calculate $q_{EA}$ for dt = 0.005, 0.02, 0.05 and $T \in [0.0, 3.0]$ 
@@ -35,3 +34,11 @@
   - Time slices: np.linspace(0.25,2.5,10). Running 2E4 episodes (Marin)
  - [x] Compute EA order parameter 
  - [x] Perform t-SNE plots of obtained bang-bang spin configurations (could be Potts spin too) 
+
+* **MB part**:
+ - [ ] Check MB protocol for stability
+* **further studies**:
+ - [ ] idea: train at positive temperature, then flip sign of temperature and initiate with pre-trained Q
+ - [ ] change direction of sweeping (is it possible?)
+ - [ ] write Q-learning based on ADAMS
+ - [ ] figure out which temperature is given by the DOS in reward space
