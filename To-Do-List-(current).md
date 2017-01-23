@@ -8,11 +8,11 @@
  - [ ] finish plots for 2LS part of paper
  - [x] smear out protocols at a fixed $\delta t$ and re-calculate $q_{EA}$
 * **Alex**:
- - [ ] get all 400 realisations for all T and dt (need for entropy)
- - [ ] run $dt=0.01, 0.005$ to get the odd points
  - [ ] get DOS by random sampling
  - [ ] Run SA at finite T for 2LS and get fidelities
  - [ ] Check the effect of increasing hmax on the $T_{min}$ transition (kink)
+ - [x] get all 400 realisations for all T and dt (need for entropy)
+ - [x] run $dt=0.01, 0.005, 0.0025, 0.0001$ to get the odd points 
  - [x] Implement fast fidelity evaluations by precomputing and storing evolution matrices.
  - [x] Adjust code for SA (small fixes).
  - [x] calculate $q_{EA}$ for dt = 0.005, 0.02, 0.05 and $T \in [0.0, 3.0]$ 
