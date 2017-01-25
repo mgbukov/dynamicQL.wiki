@@ -3,11 +3,14 @@
 - established two phase transitions in the control problem believed to be generic: from an overconstrained phase to a glassy phase at $T_\ast$, and from the glassy phase to an underconstrained phase at $T_{min}$. Both have simple interpretation on Bloch sphere.
 - fixed a tentative look for the plots of the 2LS part of paper
 - in the appendix go: scaling for even and odd effects, dynamical phase transition in ramp time, entropy, comparison to LZ (no CD driving), continuous protocols, inst fidelity, etc.
+</p></details>
+
 <details><summary>12 Jan 2017: Group discussion</summary><p>
 - What order parameter to compute exactly (fluctuations in h_i^t) 
 - Kink and phase transition
 - Entropy and fidelity histograms would be helpful
 </p></details>
+
 <details><summary>10 Jan 2017: Running jobs on the scc of SA + data analysis</summary><p>
 - Analyzing data for SGD (should have everything we need). Plots on dropbox
 - Recording available data in excel-like sheet on dropbox (using Numbers)
