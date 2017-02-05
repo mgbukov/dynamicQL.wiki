@@ -1,4 +1,8 @@
+# Feb 2017
+<details><summary>5 Feb 2017: Running MB system simulations </summary><p>
 # Jan 2017
+<details><summary>24 Jan 2017: Group discussion</summary><p>
+- established two phase transitions in the control problem believed to be generic: from an overconstrained phase to a 
 <details><summary>24 Jan 2017: Group discussion</summary><p>
 - established two phase transitions in the control problem believed to be generic: from an overconstrained phase to a glassy phase at $T_\ast$, and from the glassy phase to an underconstrained phase at $T_{min}$. Both have simple interpretation on Bloch sphere.
 - fixed a tentative look for the plots of the 2LS part of paper
