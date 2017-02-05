@@ -1,6 +1,12 @@
 # Feb 2017
+
 <details><summary>5 Feb 2017: Running MB system simulations </summary><p>
+- Comparison for different chain size and running with the symmetry sectors
+</p></details>
+
+
 # Jan 2017
+
 <details><summary>24 Jan 2017: Group discussion</summary><p>
 - established two phase transitions in the control problem believed to be generic: from an overconstrained phase to a 
 <details><summary>24 Jan 2017: Group discussion</summary><p>
